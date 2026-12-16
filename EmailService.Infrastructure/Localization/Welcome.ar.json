@@ -1,0 +1,6 @@
+﻿{
+    "Subject": "أهلاً بك!",
+    "Title": "أهلاً بك في منصتنا",
+    "Greeting": "مرحباً {{UserName}}",
+    "ButtonText": "ابدأ الآن"
+}

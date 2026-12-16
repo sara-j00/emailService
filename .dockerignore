@@ -1,0 +1,26 @@
+# Build output and editor metadata
+**/bin
+**/obj
+**/.vs
+**/.vscode
+**/.idea
+**/.git
+**/.codex
+**/.agents
+**/*.user
+**/*.suo
+
+# Local configuration and credentials: supply these at runtime.
+**/appsettings*.json
+**/.env
+**/.env.*
+**/*.env
+**/secrets.json
+**/*.pfx
+**/*.p12
+**/*.pem
+**/*.key
+
+# Local artifacts
+**/TestResults
+**/*.log

@@ -1,0 +1,6 @@
+﻿{
+    "Subject": "Welcome!",
+    "Title": "Welcome to our platform",
+    "Greeting": "Hello {{UserName}}",
+    "ButtonText": "Start now"
+}
